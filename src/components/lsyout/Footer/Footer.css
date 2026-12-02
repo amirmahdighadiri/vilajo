@@ -1,0 +1,471 @@
+/* =========================================================
+   استایل‌های مشترک
+   ========================================================= */
+
+.villas-list{
+    background-color: #F8F6F2;
+}
+
+/* جهت نوشتن متن فارسی (راست به چپ) بدون استفاده از direction
+   هر پاراگراف بر اساس اولین حرفش جهتش مشخص میشه
+   (برای تاریخ و عددها که حرف فارسی ندارن، چپ به راست میمونه) */
+.villas-list p{
+    unicode-bidi: plaintext;
+}
+
+/* همه‌ی بخش‌هایی که عرض 95 درصد و وسط‌چین بودن */
+.text-of-villas,
+.item-of-villas,
+.vilajo,
+.vilajo1,
+.comment,
+.comment-box,
+.app{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* تیترهای "چرا ویلا جو" و "نظرات مسافران" */
+.vilajo1,
+.comment{
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    text-align: right;
+}
+
+/* =========================================================
+   عنوان بخش
+   ========================================================= */
+
+.text-of-villas{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.view-moreB{
+    flex: 1;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-start;
+}
+.viewB{
+    font-size: 16px;
+}
+.svg-arrowB{
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+.tozih-of-villas{
+    flex: 1;
+    text-align: right;
+}
+.titr-of-villas{
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1px;
+}
+.titr-of-villa{
+    font-size: 16px;
+}
+
+/* =========================================================
+   کارت ویلاها
+   ========================================================= */
+
+.item-of-villas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 30px;
+    row-gap: 30px;
+    margin-bottom: 60px;
+}
+.item-of-villas-1{
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    position: relative;
+}
+.item-of-villas-1-1{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    box-sizing: border-box;
+    border-radius: 24px;
+    padding: 5px 5px 0 5px;
+}
+.item-of-villas-1-2,
+.item-of-villas-1-3{
+    text-align: right;
+}
+.item-of-villas-1-2-1{
+    margin-top: 0;
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0F3D2E;
+}
+.item-of-villas-1-3-1{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+.item-of-villas-1-3-2{
+    width: 18px;
+    margin-left: 10px;
+}
+.item-of-villas-1-3-3{
+    font-size: 15px;
+    margin: 0;
+}
+.item-of-villas-1-3-4,
+.item-of-villas-1-3-5{
+    font-size: 15px;
+    margin: 0 20px 10px 0;
+}
+.item-of-villas-1-4{
+    width: 90px;
+    border-radius: 10px;
+    border: solid 1px black;
+    background-color: #0F3D2E;
+    color: white;
+    font-size: 15px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+/* قلب روی عکس */
+.item-of-villas-1-5{
+    width: 25px;
+    position: absolute;
+    top: 12px;
+    left: 20px;
+}
+
+/* =========================================================
+   چرا ویلا جو
+   ========================================================= */
+
+.vilajo{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    border-top: solid 1px #E6E2DA;
+    border-bottom: solid 1px #E6E2DA;
+    margin-bottom: 30px;
+}
+.vilajo2{
+    border-left: solid 1px #E6E2DA;
+}
+.vilajo2:first-child{
+    border-left: none;
+}
+.vilajo2-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.vilajo2-2,
+.vilajo2-3{
+    text-align: center;
+    margin-top: 0;
+}
+.vilajo2-2{
+    font-size: 16px;
+    color: #0F3D2E;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.vilajo2-3{
+    font-size: 14px;
+    color: #787673;
+    margin-bottom: 15px;
+}
+
+/* =========================================================
+   نظرات مسافران
+   ========================================================= */
+
+.comment-box{
+    display: flex;
+    flex-direction: row-reverse;
+    column-gap: 15px;
+}
+.comment-box1{
+    flex: 1;
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    border: solid 1px #E6E2DA;
+}
+.comment-box1-1{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 15px;
+}
+.comment-box1-1-1{
+    width: 30px;
+    border-radius: 150px;
+    margin-left: 10px;
+}
+.comment-box1-2{
+    font-size: 14px;
+    color: black;
+    text-align: right;
+    margin-right: 15px;
+    margin-top: 0;
+}
+.comment-box1-3{
+    text-align: left;
+    margin-left: 20px;
+}
+
+/* =========================================================
+   بنر اپلیکیشن
+   ========================================================= */
+
+.app{
+    position: relative;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.app-1{
+    display: block;
+    width: 100%;
+    border-radius: 24px;
+}
+.app-2{
+    position: absolute;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+}
+.app-2-1{
+    color: #0F3D2E;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.app-2-2{
+    color: black;
+    font-size: 14px;
+    margin-top: 0;
+}
+.app-3{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+}
+.app3-1-1{
+    width: 120px;
+    margin-left: 20px;
+}
+
+/* =========================================================
+   فوتر
+   ========================================================= */
+
+.footer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: #0F3D2E;
+    padding-bottom: 12px;
+}
+.footer1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+}
+.footer1-1{
+    width: 20%;
+}
+.footer1-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+}
+.footer1-2-1{
+    width: 25px;
+    margin: 0 10px;
+}
+.footer2{
+    margin-right: 53%;
+}
+.footer3{
+    margin-right: 59%;
+}
+.footer3-1,
+.footer3-2{
+    color: white;
+    font-size: 14px;
+    text-align: right;
+}
+.footer3-1{
+    font-weight: bold;
+}
+.footer4{
+    position: relative;
+    margin-right: 50px;
+}
+.footer4-1{
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-align: right;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    margin-right: 10px;
+}
+.footer4-2{
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: 40px;
+    border: solid 1px black;
+    border-radius: 16px;
+    padding-right: 10px;
+    text-align: right;
+}
+/* دکمه ارسال داخل اینپوت */
+.footer4-3{
+    position: absolute;
+    left: 8px;
+    bottom: 20px;
+    padding: 6px;
+    border-radius: 10px;
+    border: solid 1px black;
+    background-color: #0F3D2E;
+    color: white;
+}
+
+/* =========================================================
+   تبلت (حداکثر 1024 پیکسل)
+   ========================================================= */
+
+@media (max-width: 1024px){
+
+    .item-of-villas{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vilajo{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .vilajo2:nth-child(odd){
+        border-left: none;
+    }
+    .vilajo2:nth-child(n+3){
+        border-top: solid 1px #E6E2DA;
+    }
+
+    .comment-box{
+        flex-wrap: wrap;
+        row-gap: 15px;
+    }
+    .comment-box1{
+        flex: 1 1 45%;
+    }
+
+    .app-1{
+        height: 220px;
+        object-fit: cover;
+    }
+    .app-2{
+        right: 30px;
+    }
+
+    .footer{
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 20px;
+    }
+    .footer2,
+    .footer3{
+        margin-right: 20px;
+    }
+    .footer4{
+        margin: 0 20px;
+    }
+}
+
+/* =========================================================
+   موبایل (حداکثر 600 پیکسل)
+   ========================================================= */
+
+@media (max-width: 600px){
+
+    .titr-of-villas{
+        font-size: 24px;
+    }
+    .titr-of-villa{
+        font-size: 13px;
+    }
+    .viewB{
+        font-size: 14px;
+    }
+
+    .item-of-villas{
+        grid-template-columns: 1fr;
+        margin-bottom: 40px;
+    }
+    .item-of-villas-1-1{
+        height: 200px;
+    }
+
+    .vilajo1,
+    .comment{
+        font-size: 20px;
+    }
+
+    .vilajo{
+        grid-template-columns: 1fr;
+    }
+    .vilajo2{
+        border-left: none;
+    }
+    .vilajo2:nth-child(n+2){
+        border-top: solid 1px #E6E2DA;
+    }
+
+    .comment-box{
+        flex-direction: column;
+    }
+
+    .app-1{
+        height: 200px;
+    }
+    .app-2{
+        right: 15px;
+    }
+    .app-2-1{
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+    .app-2-2{
+        font-size: 11px;
+    }
+    .app3-1-1{
+        width: 85px;
+        margin-left: 10px;
+    }
+
+    .footer{
+        grid-template-columns: 1fr;
+    }
+    .footer1-1{
+        width: 60px;
+    }
+}
