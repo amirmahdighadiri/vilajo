@@ -2,33 +2,7 @@
 import Link from "next/link";
 import DestinationCard from "./components/DestinationCard";
 import { ArrowLeft } from "lucide-react";
-
-const destinations = [
-    {
-        id: 1,
-        name: "شمال",
-        image: "/images/city/Shomal.webp",
-        count: "160",
-    },
-    {
-        id: 2,
-        name: "کردستان",
-        image: "/images/city/kordestan.webp",
-        count: "160",
-    },
-    {
-        id: 3,
-        name: "اصفهان",
-        image: "/images/city/Esfahan.webp",
-        count: "160",
-    },
-    {
-        id: 4,
-        name: "کیش",
-        image: "/images/city/Kish.webp",
-        count: "160",
-    },
-];
+import {destinations} from "../../../../data/index"
 
 export default function Destinations() {
     return (
