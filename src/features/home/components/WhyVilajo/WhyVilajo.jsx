@@ -9,8 +9,8 @@ function WhyVilajo(props) {
             {/*<!-- ! -------------------- Section Heading -------------------- ! -->*/}
            <SectionTitle title="چرا ویلاجو؟" />
             {/*<!-- ! -------------------- Reasons Cards -------------------- ! -->*/}
-            <div className="grid grid-cols-1 overflow-hidden rounded-3xl border border-stone bg-surface sm:grid-cols-2 lg:grid-cols-4 divide-x divide-stone">
-                {reasons.map((reason, index) => (
+            <div className="grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-stone bg-stone sm:grid-cols-2 lg:grid-cols-4">
+                {reasons.map((reason) => (
                     <ReasonCard key={reason.id} {...reason} />
                 ))}
             </div>
