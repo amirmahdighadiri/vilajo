@@ -141,4 +141,26 @@ const destinations = [
     },
 ];
 
-export {menuItems,villas,reasons,comments,footerGroups,destinations}
+const aboutFeatures = [
+    { id: 1, title: "اعتماد", icon: ShieldCheck },
+    { id: 2, title: "تجربه خاص", icon: Star },
+    { id: 3, title: "پشتیبانی خاص", icon: Headset },
+    { id: 4, title: "تنوع", icon: Gem },
+];
+
+const villaList = [
+    { id: 1, title: "ویلا استخردار لوکس در شمال", image: "/images/city/Shomal.webp", city: "مازندران، نشتارود", rate: "۴.۶", reviews: "۱۲", guests: "۸", rooms: "۳", amenity: "استخر", price: "۴,۵۰۰,۰۰۰" },
+    { id: 2, title: "کلبه چوبی در دل جنگل", image: "/images/city/kordestan.webp", city: "گیلان، ماسال", rate: "۴.۵", reviews: "۸", guests: "۴", rooms: "۲", amenity: "جکوزی", price: "۳,۲۰۰,۰۰۰" },
+    { id: 3, title: "ویلا ساحلی در کیش", image: "/images/city/Kish.webp", city: "کیش", rate: "۴.۸", reviews: "۱۱۵", guests: "۱۰", rooms: "۴", amenity: "استخر", price: "۱۲,۰۰۰,۰۰۰" },
+    { id: 4, title: "ویلا ساحلی در کیش", image: "/images/city/Kish.webp", city: "کیش", rate: "۴.۷", reviews: "۹۸", guests: "۱۰", rooms: "۴", amenity: "استخر", price: "۱۲,۰۰۰,۰۰۰" },
+    { id: 5, title: "خانه سنتی در اصفهان", image: "/images/city/Esfahan.webp", city: "اصفهان", rate: "۴.۴", reviews: "۳۲", guests: "۶", rooms: "۳", amenity: "حیاط", price: "۲,۸۰۰,۰۰۰" },
+    { id: 6, title: "ویلا مدرن در رامسر", image: "/images/city/Shomal.webp", city: "مازندران، رامسر", rate: "۴.۶", reviews: "۴۱", guests: "۶", rooms: "۲", amenity: "استخر", price: "۲,۸۰۰,۰۰۰" },
+];
+
+const villaFilters = [
+    { id: 1, name: "price", title: "محدوده قیمت (تومان)", options: ["کمتر از ۱ میلیون", "۱ تا ۵ میلیون", "۵ تا ۱۰ میلیون", "بیشتر از ۱۰ میلیون"] },
+    { id: 2, name: "amenities", title: "امکانات", options: ["استخر", "جکوزی", "پارکینگ", "باربیکیو", "اینترنت", "سونا"] },
+    { id: 3, name: "type", title: "نوع اقامتگاه", options: ["ویلا", "سوئیت", "کلبه", "آپارتمان"] },
+];
+
+export {menuItems,villas,reasons,comments,footerGroups,destinations,aboutFeatures,villaList,villaFilters}
