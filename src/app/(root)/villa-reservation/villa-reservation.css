@@ -1,0 +1,328 @@
+/* =========================================================
+   استایل‌های مشترک
+   ========================================================= */
+
+.villas-info{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: right;
+}
+
+/* جهت نوشتن متن فارسی (راست به چپ) بدون استفاده از direction
+   هر متن بر اساس اولین حرفش جهتش مشخص میشه */
+.villas-info p,
+.villas-info h2,
+.villas-info h3{
+    unicode-bidi: plaintext;
+}
+
+/* =========================================================
+   بالای صفحه: عکس، عنوان، شهر، امکانات
+   ========================================================= */
+
+.villas-info-image{
+    margin-top: 30px;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+.describtion{
+    font-size: 24px;
+    font-weight: bold;
+    color: #0F3D2E;
+}
+.location-name{
+    color: #0F3D2E;
+    display: inline;
+}
+.city{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 15px;
+}
+.city2{
+    margin-right: 10px;
+}
+.option{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.option1{
+    flex: 1;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+}
+.option1-2{
+    margin-right: 10px;
+}
+
+/* =========================================================
+   بخش اصلی (دو ستون)
+   ========================================================= */
+
+.villas-info-section{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row-reverse;
+    column-gap: 20px;
+}
+.villas-info-section1{
+    flex: 0.5 1 0%;
+    min-width: 0;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+.villas-info-section2{
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+/* ---------- ستون تاریخ و نقشه ---------- */
+
+.villas-info-section1-1{
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: solid 1px #E6E2DA;
+}
+.villas-info-section1-1-1{
+    color: #0F3D2E;
+    margin-right: 10px;
+    margin-top: 5px;
+    font-size: 20px;
+}
+.villas-info-section1-1-2{
+    border-radius: 16px;
+    border: solid 1px #E6E2DA;
+    width: 90%;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+.villas-info-section1-1-2-1{
+    color: #0F3D2E;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+.section2{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    border-top: solid 1px #E6E2DA;
+    margin-right: 10px;
+}
+.villas-info-section1-1-2-3{
+    margin-right: 10px;
+    font-size: 15px;
+}
+.villas-info-section1-1-3{
+    width: 90%;
+    height: 40px;
+    margin-right: 20px;
+    border-radius: 16px;
+    border: solid 1px black;
+    font-size: 16px;
+    background-color: #0F3D2E;
+    color: white;
+    font-weight: bold;
+}
+.villas-info-section1-1-4{
+    color: #279470;
+    text-align: center;
+    font-size: 15px;
+}
+.villas-info-section1-2-map{
+    margin-top: 30px;
+}
+.location-titr{
+    font-size: 24px;
+    color: #0F3D2E;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.villas-info-section1-2-1-map{
+    border-radius: 16px;
+    border: none;
+    width: 100%;
+    height: 40%;
+}
+
+/* ---------- ستون قیمت و توضیحات ---------- */
+
+.villas-info-section2-1{
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: solid 1px #E6E2DA;
+}
+.villas-info-section2-1-1{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 10px;
+}
+.villas-info-section2-1-1-1{
+    color: #0F3D2E;
+    font-size: 20px;
+    font-weight: bold;
+}
+/* margin-right: auto دکمه رو میبره سمت چپ کارت (به جای 425px ثابت) */
+.villas-info-section2-1-1-2{
+    background-color: #0F3D2E;
+    border: solid 1px black;
+    border-radius: 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    width: 20%;
+    height: 40px;
+    margin-right: auto;
+}
+
+/* تب‌ها */
+.villas-info-section2-2-1{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #666565;
+    margin-top: 45px;
+}
+.villas-info-section2-2-1-1{
+    border-bottom: 4px solid transparent;
+    padding-bottom: 10px;
+    margin-bottom: 0;
+    transition: border-bottom-color 0.3s ease, color 0.3s ease;
+}
+.villas-info-section2-2-1-1:hover{
+    border-bottom-color: #0F3D2E;
+    color: #0F3D2E;
+}
+.villas-info-section2-2-1-2{
+    margin-right: 80px;
+    margin-bottom: 0;
+}
+
+/* کارت توضیحات */
+.villas-info-section2-2{
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: solid 1px #E6E2DA;
+}
+.villas-info-section2-2-text{
+    font-size: 18px;
+    line-height: 40px;
+    padding: 10px;
+}
+.optin-check-main{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+}
+.option-check1,
+.option-check2,
+.option-check3,
+.option-check4{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+}
+.option-heck1-2,
+.option-check2-2,
+.option-heck3-2,
+.option-check4-2{
+    margin-right: 10px;
+}
+.option-check2{
+    margin-right: 150px;
+}
+.option-check4{
+    margin-right: 180px;
+}
+
+/* =========================================================
+   تبلت (حداکثر 1024 پیکسل)
+   ========================================================= */
+
+@media (max-width: 1024px){
+
+    .villas-info-image{
+        height: 320px;
+    }
+
+    /* ستون‌ها زیر هم میان */
+    .villas-info-section{
+        flex-direction: column;
+        row-gap: 20px;
+    }
+    .villas-info-section1,
+    .villas-info-section2{
+        flex: none;
+    }
+    .villas-info-section1{
+        display: block;
+    }
+    .villas-info-section1-2-1-map{
+        height: 300px;
+    }
+}
+
+/* =========================================================
+   موبایل (حداکثر 600 پیکسل)
+   ========================================================= */
+
+@media (max-width: 600px){
+
+    .villas-info-image{
+        height: 220px;
+    }
+    .describtion,
+    .location-titr{
+        font-size: 20px;
+    }
+
+    .option{
+        flex-wrap: wrap;
+    }
+    .option1{
+        flex: 1 1 50%;
+    }
+
+    .villas-info-section1-2-1-map{
+        height: 250px;
+    }
+
+    .villas-info-section2-1-1-1{
+        font-size: 16px;
+    }
+    .villas-info-section2-1-1-2{
+        width: 35%;
+        font-size: 14px;
+    }
+
+    .villas-info-section2-2-1{
+        font-size: 15px;
+        margin-top: 30px;
+    }
+    .villas-info-section2-2-1-2{
+        margin-right: 20px;
+    }
+
+    .villas-info-section2-2-text{
+        font-size: 15px;
+        line-height: 30px;
+    }
+    .option-check2,
+    .option-check4{
+        margin-right: 30px;
+    }
+}
