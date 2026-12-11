@@ -1,4 +1,5 @@
-import {Gem, Headset, ShieldCheck, Star} from "lucide-react";
+import {Gem, Headset, ShieldCheck, Star,BedDouble, Waves, Bath, CarFront,} from "lucide-react";
+
 
 const menuItems = [
     { id: 1, title: "خانه", link: "/" },
@@ -163,4 +164,35 @@ const villaFilters = [
     { id: 3, name: "type", title: "نوع اقامتگاه", options: ["ویلا", "سوئیت", "کلبه", "آپارتمان"] },
 ];
 
-export {menuItems,villas,reasons,comments,footerGroups,destinations,aboutFeatures,villaList,villaFilters}
+const options = [
+    { id: 1, text: "3 خواب", icon: BedDouble },
+    { id: 2, text: "استخر", icon: Waves },
+    { id: 3, text: "جکوزی", icon: Bath },
+    { id: 4, text: "پارکینگ", icon: CarFront },
+];
+
+const dates = [
+    { id: 1, label: "تاریخ ورود", date: "16 / 06 / 1403" },
+    { id: 2, label: "تاریخ خروج", date: "16 / 06 / 1403" },
+];
+
+const tabs = ["توضیحات", "امکانات", "قوانین", "نظرات"];
+
+const descriptionLines = [
+    "این ویلا با طراحی مدرن و امکانات کامل، مکانی ایده‌آل برای اقامت‌های خانوادگی و دوستانه است.",
+    "فضای باز و دلباز، استخر اختصاصی و چشم‌انداز بی‌نظیر جنگل و دریا، آرامشی خاص را برای شما به ارمغان می‌آورد.",
+    "داخل ویلا شامل 3 اتاق خواب مجهز، آشپزخانه کامل، پذیرایی بزرگ و نورگیر است.",
+    "حیاط جنگلی با باربیکیو و فضای نشیمن، شب‌های دلنشینی را برایتان رقم می‌زند.",
+    "دسترسی آسان به ساحل و مراکز خرید، این ویلا را به انتخابی عالی برای سفر تبدیل کرده است.",
+];
+
+const facilities = [
+    "استخر رو باز",
+    "جکوزی",
+    "سونا",
+    "باربیکیو",
+    "آشپزخانه",
+    "پارکینگ",
+];
+
+export {menuItems,villas,reasons,comments,footerGroups,destinations,aboutFeatures,villaList,villaFilters,options, dates, tabs, descriptionLines, facilities}
