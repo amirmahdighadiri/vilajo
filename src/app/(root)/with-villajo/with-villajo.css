@@ -1,0 +1,66 @@
+.with-villajo-main{
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* جهت نوشتن متن فارسی (راست به چپ) بدون استفاده از direction */
+.with-villajo-main p{
+    unicode-bidi: plaintext;
+}
+
+.with-villajo1{
+    position: relative;
+}
+.with-villajo-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+/* متن روی عکس
+   right به درصد نوشته شده تا همراه عکس جابه‌جا بشه (80px از 1281px) */
+.with-villajo2{
+    position: absolute;
+    top: 0;
+    right: 6.25%;
+    text-align: right;
+}
+.with-villajo2-1{
+    font-size: clamp(14px, 2.97vw, 40px);
+    font-weight: bold;
+    color: #0F3D2E;
+    margin-top: min(60px, 4vw);
+}
+.with-villajo2-2{
+    font-size: clamp(10px, 1.78vw, 24px);
+    color: #0F3D2E;
+    margin-bottom: min(60px, 4.45vw);
+}
+.with-villajo2-3{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: min(18px, 1.33vw);
+}
+.with-villajo2-3-1{
+    width: min(23px, 1.71vw);
+    background-color: #ffffff;
+    padding: min(15px, 1.11vw);
+    border-radius: 50%;
+}
+.with-villajo2-3-2{
+    margin-right: min(15px, 1.11vw);
+    font-size: clamp(10px, 1.48vw, 20px);
+}
+.with-villajo2-4{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: min(160px, 6vw);
+}
+.with-villajo2-4-1{
+    width: 15%;
+    margin-left: min(20px, 1.48vw);
+}
