@@ -1,4 +1,17 @@
-import {Gem, Headset, ShieldCheck, Star,BedDouble, Waves, Bath, CarFront,} from "lucide-react";
+import {
+    Gem,
+    Headset,
+    ShieldCheck,
+    Star,
+    BedDouble,
+    Waves,
+    Bath,
+    CarFront,
+    Search,
+    Bell,
+    CalendarCheck,
+    ClipboardCheck
+} from "lucide-react";
 
 
 const menuItems = [
@@ -195,4 +208,73 @@ const facilities = [
     "پارکینگ",
 ];
 
-export {menuItems,villas,reasons,comments,footerGroups,destinations,aboutFeatures,villaList,villaFilters,options, dates, tabs, descriptionLines, facilities}
+const questions = [
+    {
+        id: 1,
+        title: "چطور می‌تونم از ویلاجو اقامتگاه رزرو کنم؟",
+        answer:
+            "کافیه اقامتگاه موردنظرت رو جستجو کنی، تاریخ ورود و خروج رو انتخاب کنی و مراحل رزرو رو انجام بدی.",
+    },
+    {
+        id: 2,
+        title: "آیا امکان لغو رزرو وجود داره؟",
+        answer:
+            "بله، شرایط لغو رزرو با توجه به قوانین هر اقامتگاه متفاوته و قبل از رزرو می‌تونی اون‌ها رو مشاهده کنی.",
+    },
+    {
+        id: 3,
+        title: "چطور می‌تونم با میزبان ارتباط برقرار کنم؟",
+        answer:
+            "بعد از ثبت رزرو می‌تونی از طریق اطلاعات ارتباطی در اختیار قرارگرفته با میزبان در تماس باشی.",
+    },
+    {
+        id: 4,
+        title: "آیا پرداخت از طریق ویلاجو امنه؟",
+        answer:
+            "بله، پرداخت‌ها از طریق درگاه پرداخت امن انجام می‌شن.",
+    },
+    {
+        id: 5,
+        title: "چطور می‌تونم رزرو خودم رو پیگیری کنم؟",
+        answer:
+            "از طریق حساب کاربری و بخش رزروهای من می‌تونی وضعیت رزروت رو مشاهده کنی.",
+    },
+    {
+        id: 6,
+        title: "چطور با پشتیبانی ویلاجو ارتباط بگیرم؟",
+        answer:
+            "می‌تونی از طریق راه‌های ارتباطی درج‌شده در سایت با پشتیبانی ویلاجو تماس بگیری.",
+    },
+];
+
+const appFeatures = [
+    {
+        icon: Search,
+        title: "جستجوی سریع و آسان",
+        description: "اقامتگاه مورد نظرت رو راحت و سریع پیدا کن.",
+    },
+    {
+        icon: Bell,
+        title: "اعلان‌های ویژه و تخفیف‌ها",
+        description: "از پیشنهادها و تخفیف‌های ویژه باخبر شو.",
+    },
+    {
+        icon: ClipboardCheck,
+        title: "مدیریت رزروها",
+        description: "رزروهای خودت رو به‌سادگی مدیریت و پیگیری کن.",
+    },
+    {
+        icon: Headset,
+        title: "پشتیبانی ۲۴ ساعته",
+        description: "در تمام مراحل رزرو همراهت هستیم.",
+    },
+];
+
+const features = [
+    { icon: Search, title: "جستجوی سریع و آسان", description: "ویلا را با شهر، تاریخ و امکانات پیدا کنید" },
+    { icon: Bell, title: "اعلان‌های ویژه و تخفیف‌ها", description: "از پیشنهادهای تازه زودتر باخبر شوید" },
+    { icon: CalendarCheck, title: "مدیریت رزروها", description: "رزروهای خود را یک‌جا ببینید" },
+    { icon: Headset, title: "پشتیبانی ۲۴ ساعته", description: "همیشه یک نفر پاسخ‌گوی شماست" },
+];
+
+export {menuItems,villas,reasons,comments,footerGroups,destinations,aboutFeatures,villaList,villaFilters,options, dates, tabs, descriptionLines, facilities,questions,appFeatures,features}
